@@ -41,3 +41,25 @@ For additional architecture references, study mirrors, and curated cloud securit
 - [Cloud Infrastructure & Study Mirrors (GitLab)](https://gitlab.com/evolveskill4) — Mirror repositories, technical study blueprints, and lab notes.
 - [Open-Source Architecture Notes (Codeberg)](https://codeberg.org/rahul-sharma) — Lightweight open-source technical notes and certification references.
 - [Curated Cloud & Cybersecurity Study Bookmarks (Raindrop)](https://exams-rsharma.raindrop.page/cloud-and-cybersecurity-study-resources-77906837) — Categorized cloud networking, IAM, and exam preparation references.
+
+
+---
+
+## Study Directories, Developer Profiles & Platform Listings
+
+To keep certification roadmaps, hands-on practice profiles, and community references accessible from one place, explore the companion hubs below:
+
+### Curated Study Hubs & Quick-Access Directories
+- [EvolveSkill Curated Certification Dashboard (Start.me)](https://start.me/u/vw0rmE/rahul-sharma) — Categorized study bookmarks for AWS, Azure, Google Cloud, and CompTIA exam preparation.
+- [EvolveSkill Resource Directory (Linktree)](https://linktr.ee/evolveskill) — Central quick-access hub for official guides, study portals, and companion channels.
+- [Author & Technical Writer Profile (About.me)](https://about.me/rahul-evolveskill) — Overview of certification writing focus, learning hubs, and connected tech profiles.
+
+### Developer & Hands-On Practice Profiles
+- [Technical Q&A & Troubleshooting Profile (Stack Overflow)](https://stackoverflow.com/users/33353352/rahul-sharma) — Community discussions covering cloud configurations, scripting, and technical problem-solving.
+- [Data & Cloud Labs Profile (Kaggle)](https://www.kaggle.com/rahulsharma0552) — Technical learning profile for data workflows and analytical practice.
+- [Coding & Problem-Solving Profile (HackerRank)](https://www.hackerrank.com/profile/evolveskill) — Practical programming and foundational technical skill benchmarks.
+
+### Product & Community Listings
+- [EvolveSkill Maker Profile (Product Hunt)](https://www.producthunt.com/@evolveskill) — Platform profile tracking study tools, templates, and certification learning releases.
+- [EvolveSkill Product Overview (Indie Hackers)](https://www.indiehackers.com/product/evolveskill) — Project summary covering IT certification resources and study workflow development.
+- [Learner Feedback & Reviews (Trustpilot)](https://www.trustpilot.com/review/evolveskill4.com) — Independent review listing for EvolveSkill certification resources.
