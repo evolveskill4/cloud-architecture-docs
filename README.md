@@ -30,3 +30,14 @@ Platform engineers and DevOps specialists validate their core infrastructure dis
 ---
 
 *Maintained by Platform Engineering Community • Public Architectural Reference*
+
+---
+
+## Companion Technical Docs & Resource Hubs
+
+For additional architecture references, study mirrors, and curated cloud security bookmarks related to these runbooks, explore the companion resources below:
+
+- [EvolveSkill Cloud & Certification Docs (GitBook)](https://evolveskill.gitbook.io/evolveskill-docs) — Structured multi-cloud architecture notes and certification documentation.
+- [Cloud Infrastructure & Study Mirrors (GitLab)](https://gitlab.com/evolveskill4) — Mirror repositories, technical study blueprints, and lab notes.
+- [Open-Source Architecture Notes (Codeberg)](https://codeberg.org/rahul-sharma) — Lightweight open-source technical notes and certification references.
+- [Curated Cloud & Cybersecurity Study Bookmarks (Raindrop)](https://exams-rsharma.raindrop.page/cloud-and-cybersecurity-study-resources-77906837) — Categorized cloud networking, IAM, and exam preparation references.
